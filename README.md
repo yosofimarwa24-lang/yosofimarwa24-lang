@@ -1,107 +1,56 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:100C24,45:34205F,100:8B5CF6&height=250&section=header&text=MARWA%20YOSUFI&fontSize= sixty&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=THE%20ART%20OF%20BUILDING%20DIGITAL%20EXPERIENCES&descSize=13&descAlignY=62&descColor=D8C9FF" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080817,40:24164A,100:8957E5&height=230&section=header&text=MARWA%20YOSUFI&fontSize=60&fontColor=FFFFFF&fontAlignY=42&animation=twinkling&desc=FRONT-END%20DEVELOPER%20%7C%20WEBSITE%20DESIGNER&descSize=14&descAlignY=65&descColor=D8CCFF"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=B69CFF&center=true&vCenter=true&width=650&lines=Front-End+Developer;Creative+Website+Designer;React+Developer;Crafting+Digital+Experiences" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=900&color=B99AFF&center=true&vCenter=true&width=650&height=50&lines=Welcome+to+my+digital+space+%E2%9C%A8;I+design+modern+web+experiences;I+build+responsive+interfaces;Creativity+meets+technology"/>
 
 <br/>
 
-<a href="https://github.com/yosofimarwa24-lang">
-<img src="https://img.shields.io/badge/GITHUB-10101C?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/CREATIVE-8B5CF6?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/FRONT--END-25213B?style=for-the-badge&logo=code&logoColor=white"/>
+<img src="https://img.shields.io/badge/FOCUS-Front--End%20Development-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BASED%20IN-Afghanistan-24243E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STATUS-Always%20Learning-A78BFA?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 01 / THE CREATOR
-
-### Beyond Code. Into Creativity.
-
-I'm **Marwa Yosufi**, a Front-End Developer and Website Designer passionate about transforming ideas into meaningful digital experiences.
-
-I believe a great website is more than just code. It's a combination of visual storytelling, thoughtful interaction, and purposeful design.
-
-- ✦ Building modern and responsive web interfaces.
-- ✦ Creating elegant layouts and interactive experiences.
-- ✦ Exploring creative animations and visual effects.
-- ✦ Developing with React and modern JavaScript.
-- ✦ Continuously evolving my design and technical skills.
-
----
-
-## 02 / DIGITAL TOOLKIT
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
 <div align="center">
 
-### TECHNOLOGIES I WORK WITH
+I'm **Marwa Yosufi**, a Front-End Developer and Website Designer.
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github,vscode&theme=dark" />
+I enjoy transforming ideas into elegant, interactive and responsive digital experiences.
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/HTML5-CORE-17152A?style=flat-square&logo=html5&logoColor=E34F26"/>
-<img src="https://img.shields.io/badge/CSS3-DESIGN-17152A?style=flat-square&logo=css3&logoColor=1572B6"/>
-<img src="https://img.shields.io/badge/JAVASCRIPT-INTERACTION-17152A?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/REACT-UI-17152A?style=flat-square&logo=react&logoColor=61DAFB"/>
+My approach combines visual creativity, thoughtful design and clean front-end development.
 
 </div>
 
----
+<br/>
 
-## 03 / SELECTED WORKS
-
-*Selected digital experiences and creative projects.*
-
-<table width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
 
-### 01. PrimeX Exchange
+### ◈ What I Do
 
-A modern currency exchange web experience focused on clean interfaces and accessibility.
-
-**Stack:** HTML · CSS · JavaScript
-
-[EXPLORE PROJECT ↗](https://yosofimarwa24-lang.github.io/PrimeX-Exchange/)
-
-</td>
-<td width="50%" valign="top">
-
-### 02. Ask a Doctor
-
-An interactive medical consultation platform designed to make healthcare information more accessible.
-
-**Stack:** React · Bootstrap · JavaScript
-
-[EXPLORE PROJECT ↗](https://askadoctor.help/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03. Blue Future
-
-A modern website concept with a clean visual direction and responsive layout.
-
-**Stack:** HTML · CSS · JavaScript
-
-[EXPLORE PROJECT ↗](https://pashtanahabib.github.io/Blue-Future/)
+- Modern website design
+- Responsive web interfaces
+- Interactive UI development
+- Creative CSS animations
+- React-based interfaces
 
 </td>
 <td width="50%" valign="top">
 
-### 04. Girls Mental Health
+### ◈ My Interests
 
-A digital awareness experience focused on confidence, motivation, and personal growth.
-
-**Stack:** HTML · CSS · JavaScript
-
-[EXPLORE PROJECT ↗](https://yosofimarwa24-lang.github.io/girls-mental-health-and-motivation/)
+- UI/UX Design
+- Creative web experiences
+- Motion and interaction
+- Modern web technologies
+- Continuous learning
 
 </td>
 </tr>
@@ -109,48 +58,118 @@ A digital awareness experience focused on confidence, motivation, and personal g
 
 ---
 
-## 04 / DESIGN PHILOSOPHY
+<h2 align="center">✦ TECHNICAL ARSENAL ✦</h2>
 
 <div align="center">
 
-| PRINCIPLE | MY APPROACH |
-|:---|:---|
-| ✦ Aesthetics | Clean & elegant visuals |
-| ✦ Experience | User-centered interfaces |
-| ✦ Creativity | Unique design concepts |
-| ✦ Quality | Responsive & refined details |
-| ✦ Growth | Learning without limits |
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github,vscode&theme=dark" />
+
+<br/><br/>
+
+<img src="https://github-readme-tech-stack.vercel.app/api/cards?title=My%20Technology%20Stack&align=center&titleAlign=center&fontSize=20&lineCount=2&theme=github_dark&line1=html5,html5,E34F26;css3,css3,1572B6;javascript,javascript,F7DF1E;react,react,61DAFB;&line2=bootstrap,bootstrap,7952B3;git,git,F05032;github,github,FFFFFF;vscode,vscode,007ACC;" />
 
 </div>
 
 ---
 
-## 05 / BEYOND THE INTERFACE
+<h2 align="center">✦ SELECTED PROJECTS ✦</h2>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3>01 / PrimeX Exchange</h3>
+
+A modern currency exchange web application with an interactive interface.
+
+<a href="https://yosofimarwa24-lang.github.io/PrimeX-Exchange/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02 / Ask a Doctor</h3>
+
+A medical consultation platform designed to make healthcare information accessible.
+
+<a href="https://askadoctor.help/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 / Blue Future</h3>
+
+A modern website concept with responsive design.
+
+<a href="https://pashtanahabib.github.io/Blue-Future/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04 / Girls Mental Health</h3>
+
+A website focused on motivation, confidence and personal growth.
+
+<a href="https://yosofimarwa24-lang.github.io/girls-mental-health-and-motivation/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">✦ GITHUB ANALYTICS ✦</h2>
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Great%20design%20is%20not%20just%20seen.%20It%20is%20experienced.&author=Marwa%20Yosufi" width="90%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yosofimarwa24-lang&show_icons=true&hide_border=true&bg_color=0D0B19&title_color=B99AFF&icon_color=9B7BFF&text_color=E5DFFF&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yosofimarwa24-lang&layout=compact&hide_border=true&bg_color=0D0B19&title_color=B99AFF&text_color=E5DFFF"/>
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=yosofimarwa24-lang&theme=midnight-purple&hide_border=true&background=0D0B19&ring=B99AFF&fire=9B7BFF&currStreakLabel=B99AFF"/>
 
 </div>
 
 ---
 
-## 06 / LET'S CONNECT
+<h2 align="center">✦ MY CONTRIBUTION JOURNEY ✦</h2>
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yosofimarwa24-lang&bg_color=0D0B19&color=B99AFF&line=8957E5&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Coding%20Journey"/>
+
+</div>
+
+---
+
+<h2 align="center">✦ CONNECT WITH ME ✦</h2>
 
 <div align="center">
 
 <a href="https://github.com/yosofimarwa24-lang">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20WORK-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-My%20Portfolio-17152A?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
 <br/><br/>
 
-**Have an idea? Let's turn it into something remarkable.**
+**Let's create something meaningful together.**
 
 <br/>
 
-<sub>DESIGNED WITH CREATIVITY · BUILT WITH PURPOSE</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,55:34205F,100:100C24&height=130&section=footer" width="100%"/>
+<em>Design with intention. Build with passion. Create with purpose.</em>
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8957E5,50:24164A,100:080817&height=140&section=footer&animation=twinkling"/>
+
