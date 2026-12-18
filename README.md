@@ -74,7 +74,7 @@ My approach combines visual creativity, thoughtful design and clean front-end de
 
 <h2 align="center">✦ SELECTED PROJECTS ✦</h2>
 
-<table width="100%">
+<table width="80%">
 <tr>
 <td width="50%" valign="top">
 
@@ -93,7 +93,7 @@ A modern currency exchange web application with an interactive interface.
 
 A medical consultation platform designed to make healthcare information accessible.
 
-<a href="https://askadoctor.help/">
+<a href="https://yosofimarwa24-lang.github.io/Ask-a-Doctor/">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge"/>
 </a>
 
@@ -122,7 +122,19 @@ A website focused on motivation, confidence and personal growth.
 </a>
 
 </td>
+<td width="50%" valign="top">
+
+<h3>04 / home decor </h3>
+
+A website focused on home.
+
+<a href="https://yosofimarwa24-lang.github.io/home-decoration/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge"/>
+</a>
+
+</td>
 </tr>
+
 </table>
 
 ---
