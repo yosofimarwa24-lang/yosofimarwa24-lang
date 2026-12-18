@@ -124,7 +124,7 @@ A website focused on motivation, confidence and personal growth.
 </td>
 <td width="30%" valign="top">
 
-<h3>04 / home decor </h3>
+<h3>05 / home decor </h3>
 
 A website focused on home.
 
