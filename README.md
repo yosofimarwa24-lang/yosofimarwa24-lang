@@ -100,7 +100,7 @@ A medical consultation platform designed to make healthcare information accessib
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="30%" valign="top">
 
 <h3>03 / Blue Future</h3>
 
@@ -111,7 +111,7 @@ A modern website concept with responsive design.
 </a>
 
 </td>
-<td width="50%" valign="top">
+<td width="30%" valign="top">
 
 <h3>04 / Girls Mental Health</h3>
 
@@ -122,7 +122,7 @@ A website focused on motivation, confidence and personal growth.
 </a>
 
 </td>
-<td width="50%" valign="top">
+<td width="30%" valign="top">
 
 <h3>04 / home decor </h3>
 
