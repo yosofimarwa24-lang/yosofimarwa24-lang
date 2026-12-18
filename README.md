@@ -76,7 +76,7 @@ My approach combines visual creativity, thoughtful design and clean front-end de
 
 <table width="80%">
 <tr>
-<td width="50%" valign="top">
+<td width="30%" valign="top">
 
 <h3>01 / PrimeX Exchange</h3>
 
@@ -87,7 +87,7 @@ A modern currency exchange web application with an interactive interface.
 </a>
 
 </td>
-<td width="50%" valign="top">
+<td width="30%" valign="top">
 
 <h3>02 / Ask a Doctor</h3>
 
